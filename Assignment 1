@@ -1,0 +1,6 @@
+District=input("enter My district")
+if District=="Thanjavur":
+    print("its correct")
+else:
+    print("invalid")
+    
