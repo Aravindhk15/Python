@@ -1,0 +1,54 @@
+food=input("Enter your food choice")
+      
+if food=="biriyani":
+    print("your order is biriyani")
+    print("price: 200₹")
+      
+elif food=="chicken rice":
+      print("your order is chicken rice")
+      print("price: 180₹")
+
+elif food=="tawa beef":
+      print("your order is tawa beef") 
+      print("price: 150")
+  
+else:
+    print("not available food")
+
+
+
+NESTED IF ELSE
+
+
+age =int(input("enter your age"))
+licence =input("do you have a licence") 
+
+if age >= 18:
+  
+
+    if licence == "yes":
+        print("You can drive a Bike")
+    else:
+        print("You need a Licence")
+
+else:
+    print("You are under age")
+
+
+MATCH CASE
+
+
+
+vehicle =input("enter a vehicle")
+
+match vehicle:
+
+    case "bike":
+        print("You selected Bike")
+
+    case "car":
+        print("You selected Car")
+
+    case _:
+        print("Invalid Vehicle")
+    
